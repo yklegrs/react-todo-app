@@ -1,12 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Pinyon+Script&display=swap');
+
+.pinyon-script-regular {
+  font-family: "Pinyon Script", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.title-heading {
+  color:wheat;
+  font-family: "Pinyon Script", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 45px;
+}
+
 .App {
   text-align: center;
   align-items: center;
 }
 
-.header {
-  text-align: center;
-  font-size: xx-large;
-  color: blue;
+body {
+  background-color: #800000;
 }
 
 .main {
@@ -15,21 +29,50 @@
 }
 
 .task-list {
+  max-width: 500px;
+  margin: 0 auto;
   padding: 0;
+  border: 2px;
+  border-style: solid;
+  border-color: blanchedalmond;
 }
 
-.task-font {
+.task-item {
+  display: grid;
+  grid-template-columns: 1fr 100px 100px;
+  background-color: blanchedalmond;
+  border: 1px;
+  border-style: solid;
+  padding: 5px;
+  border-color: #800000;
+}
+
+.input-font {
   font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
 }
 
-.button {
-  font-family:Georgia, 'Times New Roman', Times, serif;
-  padding: 100; 
-
+.task-text{
+  flex: 1;
 }
 
+.btn-add {
+  font-family:Georgia, 'Times New Roman', Times, serif;
+  padding: 100;
+  cursor: pointer;
+}
 
+.btn-remove{
+  font-family:Georgia, 'Times New Roman', Times, serif;
+  padding: 100; 
+  cursor: pointer;
+}
 
+.btn-completed {
+  font-family:Georgia, 'Times New Roman', Times, serif;
+  padding: 100; 
+  cursor: pointer;
+}
 
-
-
+.btn-completed::after {
+  text-decoration: line-through;
+}

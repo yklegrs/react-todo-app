@@ -24,7 +24,8 @@ function App() {
     setTasks(tasks.map((task, i) => {
       if (i === index) {
         return { ...task, completed: true };
-      } else {
+      } 
+      else {
         return task;
       }
     }));
@@ -36,21 +37,21 @@ function App() {
 
   return (
     <div className= "main">
-      <h1>My Todo list</h1>
-      <input className="task-font"
+      <h1 className="title-heading">My Todo list</h1>
+      <input className="input-font"
         type="text"
         value={inputValue}
         onChange={(e) => setInputValue(e.target.value)}
         placeholder="Enter a task..."
       />
       
-      <button className= "button" onClick={handleAdd}>Add</button>
+      <button className= "btn-add" onClick={handleAdd}>Add</button>
       <ul className = "task-list">
         {tasks.map((task, index) => (
-          <li style={{ textDecoration: task.completed ? "line-through" : "none" }}>
-            {task.text}
-            <button className= "button" onClick={() => handleRemove(index)}>Remove</button>
-            <button className = "button" onClick={() => handleComplete(index)}>Completed</button>
+          <li className= "task-item" style={{ textDecoration: task.completed ? "line-through" : "none" }}>
+            <span className="task-text">{task.text}</span>
+            <button className= "btn-remove" onClick={() => handleRemove(index)}>Remove</button>
+            <button className = "btn-completed" onClick={() => handleComplete(index)}>Completed</button>
           </li>
         ))}
       </ul>
